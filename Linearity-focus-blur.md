@@ -14,7 +14,7 @@ Here we just want to calculate the size of the blur circle s in the focus plane.
 
 Depending on the distance of the distant plane y and aperture a;
 
-### s = $a \frac{y-x}{y} = a \frac{1-x}{y}$
+### s = $a \frac{y-x}{y} = a 1 - \frac{x}{y}$
 
 But instead of having a relation depending on y, we want it as a function of d which is the distance between the point O and the image of A in the focus plane.
 
