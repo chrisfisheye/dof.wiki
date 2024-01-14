@@ -1,5 +1,6 @@
 
-![9db52c82c8a84201950ba74107715c70](https://github.com/chrisfisheye/dof/assets/156583869/fc6b71fc-5224-4bb6-a129-39dd5f6aeb4a)
+![70f626d56295488c93e883494ff9a5f8](https://github.com/chrisfisheye/dof/assets/156583869/97c65074-08de-4f6f-8b83-383e3dcaddab)
+
 
 
 Equation 1: s = (a/h) * d
