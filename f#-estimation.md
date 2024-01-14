@@ -41,7 +41,7 @@ Image you want a proportion 1/3 sky , 2/3 land
 This means you shoot in the middle of 2/3 = 1/3 in the image and then dmax is 1/3 of L (r = 1/3).
 
 This means
-### $n > \frac{focal_length}{3}$
+### $n > \frac{FocalLength}{3}$
 
 There are a few assumptions, here this is an example but which can be applied in many cases.
 
