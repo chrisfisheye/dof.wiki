@@ -8,15 +8,15 @@ At the same time, this gives a much simpler demonstration !
 
 View: [original size](https://1.img-dpreview.com/files/p/E~forums/67468647/70f626d56295488c93e883494ff9a5f8)
 
-Here we just want to calculate the size of the blur circle s.
+Here we just want to calculate the size of the blur circle s in the focus plane.
 
 ## If y > x
 
-Depending on the distance of the distant plane yand aperture a;
+Depending on the distance of the distant plane y and aperture a;
 
 s = $a \frac{y-x}{y} = a \frac{1-x}{y}$
 
-But instead of having a relation depending on y, we want it as a function of d which is the distance between the point O and the image of A on the focus plane.
+But instead of having a relation depending on y, we want it as a function of d which is the distance between the point O and the image of A in the focus plane.
 
 $BC = \frac{x}{y}h$
 
@@ -32,7 +32,15 @@ $s = a(1 - \frac{h-d}{h})$
 
 **Equation 1 => $s = \frac{a}{h}d$**
 
-The size of the blurry disk varies proportionnally with distance d
+The size of the blurry disk varies proportionnally with distance d.  
+
+s and d are lengths in the focus plane but we have the same relation in the sensor plane because there is just a constant scaling factor x/f.
+
+This means :
+  
+$s_1 = \frac{a}{h}d_1$
+
+if s1 and d1 are the distances in the sensor plane.
 
 ## If y < x
 
