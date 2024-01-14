@@ -14,23 +14,23 @@ Here we just want to calculate the size of the blur circle s in the focus plane.
 
 Depending on the distance of the distant plane y and aperture a;
 
-s = $a \frac{y-x}{y} = a \frac{1-x}{y}$
+### s = $a \frac{y-x}{y} = a \frac{1-x}{y}$
 
 But instead of having a relation depending on y, we want it as a function of d which is the distance between the point O and the image of A in the focus plane.
 
-$BC = \frac{x}{y}h$
+### $BC = \frac{x}{y}h$
 
-$d = h - \frac{x}{y}h$
+### $d = h - \frac{x}{y}h$
 
 This means we have;
 
-$\frac{x}{y} = \frac{h-d}{h}$  
+### $\frac{x}{y} = \frac{h-d}{h}$  
 
-so 
+ so 
 
-$s = a(1 - \frac{h-d}{h})$
+### $s = a(1 - \frac{h-d}{h})$
 
-**Equation 1 => $s = \frac{a}{h}d$**
+> ### **Equation1: $s = \frac{a}{h}d$**
 
 The size of the blurry disk varies proportionnally with distance d.  
 
@@ -38,7 +38,7 @@ s and d are lengths in the focus plane but we have the same relation in the sens
 
 This means :
   
-$s_1 = \frac{a}{h}d_1$
+### $s_1 = \frac{a}{h}d_1$
 
 if s1 and d1 are the distances in the sensor plane.
 
@@ -46,7 +46,7 @@ if s1 and d1 are the distances in the sensor plane.
 
 Let me save some efforts but with the same logic we will find that
 
-**Equation 2 => $s = -\frac{a}{h}d$**
+> ### **Equation2: $s = -\frac{a}{h}d$**
 
 d is the abscissa and will be negative
 
