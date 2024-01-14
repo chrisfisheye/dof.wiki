@@ -3,20 +3,25 @@
 
 
 
-Equation 1: s = (a/h) * d
 
+* Equation 1: 
 
- Things get even more interesting.
+s = (a/h) * d
 
-In the sensor plane the equation above is valid but now with
+Things get even more interesting.
 
-s the size of the blur (on the sensor)
-d the distance (ion the sensor too).
-a = f/n where n is the f#
+In the sensor plane the equation above is valid but now with:  
+* s the size of the blur (on the sensor)
+* d the distance (ion the sensor too).
+* a = f/n where n is the f#
+
 We want the size blur to be inferior to a max.
 
-(f/n) * dmax/h < smax
-n > (f*dmax) / (h*smax)
+
+$\frac{f}{n} * \frac{d_{max}}{h} < s_{max}$  
+
+$n > \frac{f * d_{max}}{h*s_{max}}$
+
 We can express smax relatively ot the height of the sensor with a number k
 
 smax = L/k (for instance k = 1600 gives acceptable resolution).
