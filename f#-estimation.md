@@ -3,7 +3,7 @@
 
 * Equation 1: 
 
-$s = \frac{a}{h} * d$
+$s = \frac{a}{h} d$
 
 Things get even more interesting.
 
@@ -27,7 +27,7 @@ $dmax = r * L$
 
 This gives the relation:
 
-$n > f * \frac{k}{h} * r$
+$n > f  \frac{k}{h}  r$
 
 APPLICATION (the result is stuning...);
 
