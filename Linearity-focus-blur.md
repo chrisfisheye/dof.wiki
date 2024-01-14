@@ -25,7 +25,7 @@ $d = h - \frac{x}{y}h$
 This means we have;
 
 $\frac{x}{y} = \frac{h-d}{h}$
-so $s = a(1 - \frac{h-d}{h}$
+so $s = a(1 - \frac{h-d}{h})$
 
 **Equation 1 => $s = \frac{a}{h}d$**
 
