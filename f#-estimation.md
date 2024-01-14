@@ -20,7 +20,7 @@ We want the size blur to be inferior to a max.
 
 ### $n > \frac{f * d_{max}}{h*s_{max}}$
 
-We can express smax relatively ot the height of the sensor with a number k
+We can express smax relatively to the height of the sensor with a number k
 ### $s_{max} = \frac{L}{k}$ 
 
 (for instance k = 1600 gives acceptable resolution).   
