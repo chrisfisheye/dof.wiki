@@ -5,13 +5,15 @@ Here is the diagram that you can find [here](Linearity-focus-blur)
 
 * Equation 1: 
 
+Here we note d and not d<sub>s<sub> the distance measured on the sensor.
+
 ### $s = \frac{a}{h} d$
 
 Things get even more interesting.
 
 In the sensor plane the equation above is valid but now with:  
 * s the size of the blur (on the sensor)
-* d the distance (ion the sensor too).
+* d the distance (on the sensor too).
 * a = f/n where n is the f#
 
 We want the size blur to be inferior to a max.
