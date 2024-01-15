@@ -2,6 +2,10 @@ This is a typical example where the height of the camera above the plane corresp
 
 ### $f_{number} = f * \frac{r}{2}$
 
+With r:
+* r: the part (quotient like 1/2, 1/3...) of the image behind or in front the focus plane. It should be measured **in the image** !
+* f: the focal length
+
 Let's take this example
 
 <img src="https://github.com/chrisfisheye/dof/assets/156583869/d75d0ea5-6996-4f4b-90b6-241015ca60de" width="800">
@@ -24,7 +28,7 @@ In my case I had used  focal_length = 23.3mm, this means I should use f#=3 at mi
 * of course, you should not focus and recompose, otherwise you loose accuracy.
 * I am standing up on the ground, the altitude of the camera is about 1,6m (1600mm) above the ground.
 * I use the constant 800 (kind of height resolution), it is equivalent to having a circle of confusion = 0.03. 
-* The camera is not tilted down/up too much relatively to the plane. PThis can be neglected in most cases, otherwise there is a slight adjutement to make, see the goan example. 
+* The camera is not tilted down/up too much relatively to the plane. PThis can be neglected in most cases, otherwise there is a slight adjutement to make, see the goban example. 
 
 Just for information, F I had used f#=9 for this image.
 
