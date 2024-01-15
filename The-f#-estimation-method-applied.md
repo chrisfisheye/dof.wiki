@@ -1,6 +1,6 @@
 Let's take this example
 
-
+<img src="https://github.com/chrisfisheye/dof/assets/156583869/164db7d0-8169-4d07-9f13-511869637460" width="800">
 
 
 We use as the ground as the straight plane, the horizontal line show the position of the different distant planes. These planes are vertical.
