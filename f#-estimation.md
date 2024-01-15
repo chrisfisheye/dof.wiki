@@ -25,7 +25,8 @@ We want the size blur to be inferior to a max.
 We can express smax relatively to the height L of the sensor with a number k
 ### $s_{max} = \frac{L}{k}$ 
 
-(for instance k = 800 gives acceptable resolution).   
+For instance k = 800 gives acceptable resolution. This corresponds to circle of confusion commonly used = 0.03mm
+
 and let's express d in term of a ratio of the sensor Height
 
 $dmax = r * L$
