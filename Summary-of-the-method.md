@@ -13,7 +13,9 @@
   * This means that the the main contraints are for the foreground area to achieve minimum sharpness. The foreground area is delimited with the focus plane and near dof plane.
   * Estime the part of this area relatively to the image (1/3 of the image, 1/4) ... We call r this ratio.
 
-  * Then the minimum f# that must be used is f# > focal_length/(2*r)**
+  * Then the minimum f# that must be used is 
+
+**f# > focal_length/(2*r)**
 
 For the foreground, just consider the background area instead.
 
