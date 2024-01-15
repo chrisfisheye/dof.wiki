@@ -5,7 +5,7 @@ Here is the diagram that you can find [here](Linearity-focus-blur)
 
 * Equation 1: 
 
-Here we note d and not d<sub>s<sub> the distance measured on the sensor.
+Here we note d and not d<sub>s</sub> the distance measured on the sensor.
 
 ### $s = \frac{a}{h} d$
 
