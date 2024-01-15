@@ -7,15 +7,23 @@ We represent here the focus plane and a distant plane. Any point in the distant 
 
 View: [original size](https://1.img-dpreview.com/files/p/E~forums/67468647/70f626d56295488c93e883494ff9a5f8)
 
-Here we just want to calculate the size of the blur circle s in the focus plane.
+Let's take a point A which is at distant y. 
+
+Here we just want to calculate the size of the blur circle for this point. .
 
 ## If y > x
 
 Depending on the distance of the distant plane y and aperture a;
 
-### s = $a \frac{y-x}{y} = a (1 - \frac{x}{y})$
+### s = $a * m * (1-\frac{x}{y})$
 
-But instead of having a relation depending on y, we want it as a function of d which is the distance between the point O and the image of A in the focus plane.
+m is the magnification at the subject plane, which is  (f-x)/x (f being the focal length).
+
+We calculate the image of the point A, not directly on the sensor plane but in the focus plane.
+
+We will express the position of this point A relatively to point O, so we calculate the distance BC
+ 
+
 
 ### $BC = \frac{x}{y}h$
 
@@ -27,27 +35,31 @@ This means we have;
 
  so 
 
-### $s = a(1 - \frac{h-d}{h})$
+### $s = a * m * (1 - \frac{h-d}{h})$
 
-> ### **Equation1: $s = \frac{a}{h}d$**
+> ### **Equation1: $s = m * \frac{a}{h}d$**
 
-The size of the blurry disk varies proportionnally with distance d.  
+The size of the blurry disk varies proportionally with distance d.  
 
-s and d are lengths in the focus plane but we have the same relation in the sensor plane because there is just a constant scaling factor x/f.
+d is seen on the sensor with a length that we will call d<sub>s</sub> = d * m 
 
 This means :
   
-### $s_1 = \frac{a}{h}d_1$
+### $s = \frac{a}{h}d_s$
 
-if s1 and d1 are the distances in the sensor plane.
+Interpretation:
+
+We can represent  now how the blur size varies when A moves along the line. The key point is that this A postion is seen on the sensor, or equivalently in the image.
+
+O is simply the point of the line in the focus plane where the blur size is 0. 
 
 ## If y < x
 
 Let me save some efforts but with the same logic we will find that
 
-> ### **Equation2: $s = -\frac{a}{h}d$**
+> ### **Equation2: $s = -\frac{a}{h}d_s$**
 
-d is the abscissa and will be negative
+d<sub>s</sub> is the abscissa and will be negative.
 
 So the blurry disk size is proportional to distance d, anf of course equals 0 when d=0 (means no blur  on the focus plane)
 
