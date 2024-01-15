@@ -16,8 +16,9 @@ I can use
 In my case I had used  focal_length = 23.3mm, this means I should use f#=6 at minimum. And that's it !!
 
 Here are the assumptions:
+* of course, you should not focus and recompose, otherwise loose accuracy.
 * I am standing up on the ground, the altitude of the camera is about 1,6m (1600mm) above the ground.
-* I want about 1600 pixels resolution in the height dimension of the image
+* I want about 1600 pixels resolution in the height dimension of the image which I consider as sharp. This parameter is equivalent to the circle of confusion in usual dof methods.
 * The camera is not tilted down/up too much relatively to the plane. Please note can often be neglected, otherwise there is a slight adjutement to make. 
 
 For this picture I had used f#=9
