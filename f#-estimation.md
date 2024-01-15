@@ -23,7 +23,7 @@ We want the size blur to be inferior to a max.
 We can express smax relatively to the height L of the sensor with a number k
 ### $s_{max} = \frac{L}{k}$ 
 
-(for instance k = 1600 gives acceptable resolution).   
+(for instance k = 800 gives acceptable resolution).   
 and let's express d in term of a ratio of the sensor Height
 
 $dmax = r * L$
@@ -34,19 +34,19 @@ This gives the relation:
 
 # APPLICATION
 
-Let's say you stand up directly on the ground so in average the camera will be at height 1600mm so k/h = 1 (we will express distances in mm). This is a very common case.
+Let's say you stand up directly on the ground so in average the camera will be at height 1600mm so k/h = 1/2 (we will express distances in mm). This is a very common case.
 
 Image you want a proportion 1/3 sky , 2/3 land
 
 This means you shoot in the middle of 2/3 = 1/3 in the image and then dmax is 1/3 of L (r = 1/3).
 
 This means
-### $n > \frac{FocalLength}{3}$
+### $n > \frac{FocalLength}{6}$
 
 There are a few assumptions, here this is an example but which can be applied in many cases.
 
-This means for instance that if you want to shoot landscape with a 24mm lens in these conditions, choose at least f#=8. With whatever sensor size !
+This means for instance that if you want to shoot landscape with a 24mm lens in these conditions, choose at least f#=4. With whatever sensor size !
 
-With ration 1/2 sky , 1/2 land you have to be above f# = 4
+With ration 1/2 sky , 1/2 land you have to be above f# = 2
 
 You can find other simple applications, not only for hyperfocal as above.
