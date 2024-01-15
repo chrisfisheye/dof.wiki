@@ -11,7 +11,8 @@ In blue the far dof limit we want to have behind the focus plane. Please note th
 
 The part between these 2 horizontal lines represent about 1/4 of the total height of the image.
 
-I can use f# > focal_length/4
+I can use 
+> f# > focal_length/4
 
 In my case I had used  focal_length = 23.3mm, this means I should use f#=6 at minimum. And that's it !!
 
