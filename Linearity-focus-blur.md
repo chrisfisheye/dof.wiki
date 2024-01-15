@@ -55,3 +55,9 @@ So the blurry disk size is proportional to distance d, anf of course equals 0 wh
 It will look like this function, the blur circle size is 0 at the focus plane:
 
 <img src="https://github.com/chrisfisheye/dof/assets/156583869/15ca36c9-b0f8-409a-b80c-9b19bd6f7693" width="300">
+
+To illustrate this, here is what happens with the blur magnified. If focused between the 2 lines, the blur size is 0 at the focus plane and then it changes gradually with the distance to it.
+
+![blur](https://github.com/chrisfisheye/dof/assets/156583869/a293c455-9ea4-410e-a4bc-3e4722226a5e)
+
+
