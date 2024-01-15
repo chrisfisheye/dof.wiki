@@ -27,7 +27,6 @@ In my case I had used  focal_length = 23.3mm, this means I should use f#=3 at mi
 
 * of course, you should not focus and recompose, otherwise you loose accuracy.
 * I am standing up on the ground, the altitude of the camera is about 1,6m (1600mm) above the ground.
-* I use the constant 800 (kind of height resolution), just use a higher number for more sharpness, or lower if you can accept more blur. 
 * The camera is not tilted down/up too much relatively to the plane. PThis can be neglected in most cases, otherwise there is a slight adjutement to make, see the goban example. 
 
 Just for information, F I had used f#=9 for this image.
