@@ -17,7 +17,7 @@ Depending on the distance of the distant plane y and aperture a;
 
 ### s = $a * m * (1-\frac{x}{y})$
 
-m is the magnification at the subject plane, which is  (f-x)/x (f being the focal length).
+m is the magnification at the subject plane, which is  f/(x-f) (f being the focal length).
 
 We calculate the image of the point A, not directly on the sensor plane but in the focus plane.
 
@@ -67,7 +67,7 @@ It will look like this function, the blur circle size is 0 at the focus plane:
 
 <img src="https://github.com/chrisfisheye/dof/assets/156583869/15ca36c9-b0f8-409a-b80c-9b19bd6f7693" width="300">
 
-To illustrate this, here is what happens with the blur magnified. If focused between the 2 lines, the blur size is 0 at the focus plane and then it changes gradually with the distance to it.
+To illustrate this, here is what happens with the blur magnified. If focused between the 2 lines, the blur size is 0 at the focus plane and then it changes gradually with the distance to it *in the image*.
 
 ![blur](https://github.com/chrisfisheye/dof/assets/156583869/a293c455-9ea4-410e-a4bc-3e4722226a5e)
 
