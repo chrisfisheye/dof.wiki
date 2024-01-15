@@ -17,7 +17,7 @@
 
 For the foreground, just consider the background area instead.
 
-## adaptation of this rule
+# adaptation of this rule
 
   * the general formula is f# > f * (k/h) * r
 
