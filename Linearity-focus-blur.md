@@ -16,6 +16,7 @@ Here we just want to calculate the size of the blur circle for this point. .
 Depending on the distance of the distant plane y and aperture a;
 
 ### s = $a * m * (1-\frac{x}{y})$
+This formula can be found [here](https://en.wikipedia.org/wiki/Depth_of_field#Foreground_and_background_blur)
 
 m is the magnification at the subject plane, which is  f/(x-f) (f being the focal length).
 
