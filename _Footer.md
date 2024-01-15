@@ -1,3 +1,8 @@
+# The method explained briefly
+
+Good starting point to understand how the method can be applied:
+[Summary of the method](Summary-of-the-method)
+
 # Simplification of dof equations on image/sensor plane
 
 * [Linearity_focus_blur in image plane](Linearity-focus-blur)
