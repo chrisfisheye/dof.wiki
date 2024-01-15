@@ -35,7 +35,7 @@ This gives the relation:
 
 ### $n > f  \frac{k}{h}  r$
 
-# APPLICATION
+# Application
 
 Let's say you stand up directly on the ground so in average the camera will be at height 1600mm so k/h = 1/2 (we will express distances in mm). This is a very common case.
 
