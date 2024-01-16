@@ -7,7 +7,7 @@ Good starting point to understand how the method can be applied:
 # Simplification of dof equations on image/sensor plane
 
 * [Linearity_focus_blur in image plane](Linearity-focus-blur)
-* [f# estimate](f%23-estimation)
+* [f# estimate](f%23-estimate)
 
 # Some examples
 * [The f# estimate method applied](The-f%23-estimate-method-applied)
