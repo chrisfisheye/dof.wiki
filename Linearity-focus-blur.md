@@ -50,7 +50,7 @@ This means :
 
 Interpretation:
 
-We can represent  now how the blur size varies when A moves along the line. The key point is that this A postion is seen on the sensor, or equivalently in the image.
+We can represent  now how the blur size varies when A moves along the line. The key point is that this A position is seen on the sensor (<=>in the image), **the relation is valid in the image**. 
 
 O is simply the point of the line in the focus plane where the blur size is 0. 
 
