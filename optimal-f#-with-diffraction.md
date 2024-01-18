@@ -15,7 +15,7 @@ with a = f/n this means:
 
 ### $n = \sqrt{\frac{L}{c} \frac{rf}{h}}$
 
-$\frac{L}{c}$ is a constant. We can take c = 0.0147mm, L=24mm (in landscape mode)
+$\frac{L}{c}$ is a constant. We can take c = 0.0147mm (corresponding to the middle of the visible spectrum (~550 nm), L=24mm (in landscape mode)
 
 This gives:
 ### $n = 134 \sqrt{\frac{rf}{h}}$
