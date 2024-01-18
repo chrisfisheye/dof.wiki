@@ -15,7 +15,7 @@ with a = f/n this means:
 
 ### $n = \sqrt{\frac{L}{c} \frac{rf}{h}}$
 
-$\frac{L}{c} is a constant. We can take c = 0.0147mm, L=24mm (in landscape mode)
+$\frac{L}{c}$ is a constant. We can take c = 0.0147mm, L=24mm (in landscape mode)
 
 This gives:
 ### $n = 134 \sqrt{\frac{rf}{h}}$
@@ -25,7 +25,7 @@ In case h = 1600 we have this simple equation:
 
 ## Comparison with the usual method
 
-With h = 1600, n = fr
+With h = 1600, n = rf/2
 
-
+![comparison](https://github.com/chrisfisheye/dof/assets/156583869/d6e6e3eb-6fe6-4017-ab48-cc545ccf1115)
 
