@@ -3,7 +3,14 @@ Wed can now make an estimate of the optimal f# to use in order to have the minim
 
 The optimal f# will be reached when the focus blur wil be equal to the diffraction blur at these limits.
 
-We can model the diffraction blur with the formula:  c* n, where c is a constant.
+We can model the diffraction blur with the formula:  c* n, 
+
+we will note: 
+* c a constant = 0.0147mm (corresponding to the middle of the visible spectrum (~550 nm)
+* a the aperture
+* n the numerical aperture
+* L the height of the image sensor
+* r the ratio, of the image that we want in acceptable focus.
 
 So at the limits of the area we want to optimise
 
