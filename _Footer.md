@@ -8,6 +8,7 @@ Good starting point to understand how the method can be applied:
 
 * [Linearity_focus_blur in image plane](Linearity-focus-blur)
 * [f# estimate](f%23-estimate)
+* [Taking into account diffraction](optimal-f%23-with-diffraction)
 
 # Some examples
 * [The f# estimate method applied](The-f%23-estimate-method-applied)
