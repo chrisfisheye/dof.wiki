@@ -1,6 +1,6 @@
 Here is the demonstration of linearity of the blur circle size along the line between the near/far focus.
 
-We represent here the focus plane and a distant plane. Any point in the distant plane will be blurry. The camera is pointing down to demonstrate the general case, it may not be parallel to the plane.
+We represent here the focus plane and a distant plane. Any point in the distant plane will be blurry. The camera is pointing down to demonstrate the general case in the direction of the large arrow, it may not be parallel to the plane.
 
 ![70f626d56295488c93e883494ff9a5f8](https://github.com/chrisfisheye/dof/assets/156583869/a949dd17-a980-455b-b465-0ba9dca90448)
 
