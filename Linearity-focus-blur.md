@@ -38,7 +38,7 @@ This means we have;
 
 ### $s = a * m * (1 - \frac{h-d}{h})$
 
-> ###  $s = m * \frac{a}{h}d$
+###  $s = m * \frac{a}{h}d$
 
 The size of the blurry disk varies proportionally with distance d.  
 
