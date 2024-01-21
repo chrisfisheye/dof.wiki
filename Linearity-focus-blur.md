@@ -38,7 +38,7 @@ This means we have;
 
 ### $s = a * m * (1 - \frac{h-d}{h})$
 
-> ### **Equation1: $s = m * \frac{a}{h}d$**
+> ###  $s = m * \frac{a}{h}d$
 
 The size of the blurry disk varies proportionally with distance d.  
 
@@ -46,7 +46,7 @@ d is seen on the sensor with a length that we will call d<sub>s</sub> = d * m
 
 This means :
   
-### $s = \frac{a}{h}d_s$
+> ### **Equation1:: $s = \frac{a}{h}d_s$**
 
 Interpretation:
 
