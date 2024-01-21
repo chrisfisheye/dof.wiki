@@ -14,3 +14,6 @@ Good starting point to understand how the method can be applied:
 * [The f# estimate method applied](The-f%23-estimate-method-applied)
 * [landscape](https://github.com/chrisfisheye/dof/wiki/Landscape)
 * [Use case with a significant tilt](https://github.com/chrisfisheye/dof/wiki/Goban-example)
+
+# Questions/Contact
+Feel free to contact me at chbailly@gmail.com
