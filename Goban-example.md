@@ -3,8 +3,7 @@ In this example, I focus in the middle and try to have everything behind in acce
 
 Here is the scene:
 
-
-![goban2](https://github.com/chrisfisheye/dof/assets/156583869/0b97a673-63d2-4f9b-8aff-d4fd4106335b)
+![tilt_angle](https://github.com/chrisfisheye/dof/assets/156583869/df454891-6411-428e-81e9-4d5aa1b6b8e4)
 
 
 It is important to note how h is measured due to the tilt.
