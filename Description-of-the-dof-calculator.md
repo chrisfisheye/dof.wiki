@@ -1,4 +1,4 @@
-# An "estimate on image" dof calculator
+# An "estimate in image" dof calculator
 ## The basics
 This is a new dof calculator which gives the **same results** as an usual dof calculator. The main difference is that instead of estimating distances on the scene, it requires that you simply estimate directly **<u>in the image</u>**.
 
