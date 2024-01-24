@@ -3,7 +3,7 @@
 This is a new dof calculator which gives the **same results** as an usual dof calculator. The main difference is that instead of estimating distances on the scene, it requires that you simply estimate directly **<u>in the image</u>**.
 
 ### assumptions
-But there is a requirement: 
+A few constraints to see if the method can apply:
 
 1. <u>A reference plane</u>
 
@@ -26,6 +26,10 @@ You must be able to estimate the altitude above the reference plane taking into 
 * in many use cases, the tilt is 98% neglectible. In landscape photography, streets, inside buildings, the tilt is often minor.
 * If this is not the case, you can either estimate directly the distance h (see the schema above) or apply an adjustment with the formula:
 $1/sin(\alpha)$
+
+3. <u>Do not focus and recompose</u>
+
+This is a normal assumption for better accuracy.
 
 ### Step 1: Select near + far focus limit method
 Here is the first important point
