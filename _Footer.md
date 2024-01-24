@@ -1,11 +1,11 @@
 # The dof calculator (coming soon...)
-<img src="https://github.com/chrisfisheye/dof/assets/156583869/370f9a58-0ffb-43a3-82f9-2a198893a77b" alt="drawing" width="500"/>
+<img src="https://github.com/chrisfisheye/dof/assets/156583869/370f9a58-0ffb-43a3-82f9-2a198893a77b" alt="drawing" width="200"/>
 
 # The method explained briefly
 
 Good starting point to understand how the method can be applied:
 
-[Summary of the method](Summary-of-the-method)
+[Summary of the method](Description-of-the-dof-calculator)
 
 
 # Simplification of dof equations on image/sensor plane
