@@ -8,7 +8,7 @@ This is a new dof calculator which gives the **same results** as an usual dof ca
 $$
 \Huge f_\\# = f \times \frac{k}{h} \times  r
 $$
-* f is the focal length (real not equivelent)
+* f is the focal length (real not equivalent)
 *  r is the portion of the total image (in the height dimension) in terms of ratio (1/3, ..) which represents the area between the focus line and the dof limit.
 *  k is a number of pixels, representing the resolutions that you have at your limits. k =800 in landscape mode or 1200 in portrait mode gives results 100% consistent with an usual dof calculator (similar to Coc = 0.03mm for FF)
 
