@@ -15,7 +15,9 @@ $$
 *  k is a number of pixels, representing the resolutions that you have at your limits. k =800 in landscape mode or 1200 in portrait mode gives results 100% consistent with an usual dof calculator (similar to Coc = 0.03mm for FF)
 * h is the height of the camera above the reference plane
 
-
+> [!IMPORTANT]
+>
+> This formula is 100% independent of sensor size !!!
 
 ### assumptions
 A few constraints to see if the method can apply:
