@@ -7,7 +7,7 @@ Here is the diagram that you can find [here](Linearity-focus-blur)
 
 Here we note d and not d<sub>s</sub> the distance measured on the sensor.
 
-### $s = \frac{a}{h} d$
+$\Large s = \frac{a}{h} d$
 
 Things get even more interesting.
 
@@ -18,23 +18,23 @@ In the sensor plane the equation above is valid but now with:
 
 We want the size blur to be inferior to a max.
 
-### $\frac{f}{n} * \frac{d_{max}}{h} < s_{max}$  
+$\Large \frac{f}{n} \times \frac{d_{max}}{h} < s_{max}$  
 
-### $n > \frac{f * d_{max}}{h*s_{max}}$
+$\Large n > \frac{f \times d_{max}}{h \times s_{max}}$
 
 We can express smax relatively to the height L of the sensor with a number k
-### $s_{max} = \frac{L}{k}$ 
+$\Large s_{max} = \frac{L}{k}$ 
 
 For instance k = 800 gives acceptable resolution. This corresponds to circle of confusion commonly used = 0.03mm. **The results will be 100% consitent with a basic dof calculator with k=800**  
 In portrait mode, you should use k = 1200.
 
 and let's express d in term of a ratio r of the sensor Height
 
-$dmax = r * L$
+$\Large dmax = r \times L$
 
 This gives the relation:
 
-### $n > f  \frac{k}{h}  r$
+$\Large n > f  \frac{k}{h}  r$
 
 # Application
 
@@ -45,7 +45,7 @@ Image you want a proportion 1/3 sky , 2/3 land
 This means you shoot in the middle of 2/3 = 1/3 in the image and then dmax is 1/3 of L (r = 1/3).
 
 This means
-### $n > \frac{FocalLength}{6}$
+$\Large n > \frac{FocalLength}{6}$
 
 There are a few assumptions, here this is an example but which can be applied in many cases.
 
