@@ -1,6 +1,6 @@
 This is a typical example where the height of the camera above the plane corresponds to a person height at eye level (about 160mm) which means the relation becomes
 
-### $f_{number} = f * \frac{r}{2}$
+$\Large f_{number} = f \times \frac{r}{2}$
 
 With r:
 * r: the part (quotient like 1/2, 1/3...) of the image behind or in front the focus plane. It should be measured **in the image** !
