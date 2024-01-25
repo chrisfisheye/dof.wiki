@@ -3,7 +3,7 @@
 
 This is a new dof calculator which gives the **same results** as an usual dof calculator. The main difference is that instead of estimating distances on the scene, it requires that you simply estimate directly **<u>in the image</u>**.
 
-The method works in use cases where you have a **reference plane**, like a street, floor of a building, flat landscape, river... and you can easily estimate the altitude of the camera above this plane.
+The method works in use cases where you have a **reference plane**, like a street, floor of a building, flat landscape, river.. The focus plane, and the near/far limits of the dof will have positions in this plane.  You must also be able to  easily estimate the altitude of the camera above this plane.
 
 ### The simple formula in the image dimension
 
