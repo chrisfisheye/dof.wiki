@@ -1,6 +1,18 @@
 # An "estimate in image" dof calculator
 ## The basics
+
 This is a new dof calculator which gives the **same results** as an usual dof calculator. The main difference is that instead of estimating distances on the scene, it requires that you simply estimate directly **<u>in the image</u>**.
+
+### The simple formula in the image dimension
+
+$$
+\Huge f_\\# = f \times \frac{k}{h} \times  r
+$$
+* f is the focal length (real not equivelent)
+*  r is the portion of the total image (in the height dimension) in terms of ratio (1/3, ..) which represents the area between the focus line and the dof limit.
+*  k is a number of pixels, representing the resolutions that you have at your limits. k =800 in landscape mode or 1200 in portrait mode gives results 100% consistent with an usual dof calculator (similar to Coc = 0.03mm for FF)
+
+
 
 ### assumptions
 A few constraints to see if the method can apply:
@@ -8,11 +20,11 @@ A few constraints to see if the method can apply:
 1. <u>A reference plane</u>
 
 You must have a reference where you will have the different positions of these distant planes:
-  - near dof limit plane
-  - focus plane
-  - far dof limit plane
+- near dof limit plane
+- focus plane
+- far dof limit plane
 
-This plane works with  straight plane, but this is used as an estimate method so you have some latitude. It does not necessarily have to be at the same altitude, it can have a constant slope. Typically this will be a street, a landscape (the ground plane), the floor of a building .. The positions of these planes along the  plane of reference are displayed with horizontal lines.
+This plane works with  straight plane, but this is used as an estimate method so you have some latitude. It does not necessarily have to be at the same altitude, it can have a constant slope. Typically this will be a street, a landscape (the ground plane), the floor of a building ... The positions of these planes along the  plane of reference is displayed with horizontal lines.
 
 2. <u>A known altitude above this plane</u>
 
@@ -20,12 +32,14 @@ You must be able to estimate the altitude above the reference plane taking into 
 
 <img src="https://github.com/chrisfisheye/dof/assets/156583869/4a612aaf-9094-4152-8ba8-0a4a9208c695" alt="tilt" width="400"/>
 
- *A few remarks*:
+*A few remarks*
 
 * Your height does not change, if for instance you shoot at eyes level you will use mainly the same h everytime.
 * in many use cases, the tilt is 98% neglectible. In landscape photography, streets, inside buildings, the tilt is often minor.
 * If this is not the case, you can either estimate directly the distance h (see the schema above) or apply an adjustment with the formula:
-$1/sin(\alpha)$
+$$
+1/sin(\alpha)
+$$
 
 3. <u>Do not focus and recompose</u>
 
@@ -42,11 +56,9 @@ With the dof calculator, you select both limits and it automatically draw a hori
 
 ### Step 2: compute f<sub>#</sub>
 
-The dof calculator computes f# based on this formula
-### *f<sub>#</sub>* = $f *   r  \frac{k}{h}$
-* f is the focal length (real not equivelent)
-*  r is the portion of the total image (in the height dimension) in terms of ratio (1/3, ..) which represents the area between the focus line and the dof limit.
-*  k is a number of pixels, representing the resolutions that you have at your limits. k =800 in landscape mode or 1200 in portrait mode gives results 100% consistent with an usual dof calculator (similar to Coc = 0.03mm for FF)
+The dof calculator computes f<sub>#</sub> based on this formula
+
+
 
 ### An alternative method (Select focus + limit)
 
@@ -77,5 +89,11 @@ mirrorless displays the camera level with the tilt up/down, it can help to adjus
 
 ## diffraction taken into account
 
-You have also the optimal f<sub>#</sub> to use for maximum sharpness at the near/far limits.  
-This will give a good resolution at these limits but will often reduce the resolution near the focus plane. Using the first f<sub>#</sub> as a minimum value and the diffraction f<sub>#</sub> as the maximum value can be of a great help for the photographer.
+You have also the optimal f<sub>#</sub> (called f# diffraction) to use for maximum sharpness at the near/far limits.
+This is calculated using this equation:
+
+$$
+\Large f_\\# = 134 \sqrt{\frac{rf}{h}}
+$$
+
+This will give a good resolution at these limits but will often reduce the resolution near the focus plane. Using the first f<sub>#</sub> as a minimum value and the diffraction f<sub>#</sub>  as the maximum value can be of a great help for the photographer.
