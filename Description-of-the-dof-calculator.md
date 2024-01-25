@@ -56,7 +56,8 @@ With the dof calculator, you select both limits and it automatically draw a hori
 
 ### Step 2: compute f<sub>#</sub>
 
-The dof calculator computes f<sub>#</sub> based on this formula
+The dof calculator computes f<sub>#</sub> based on the formula.  
+It also gives the f<sub>#</sub> taking into account diffraction.
 
 
 
