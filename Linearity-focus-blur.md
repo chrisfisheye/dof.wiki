@@ -15,7 +15,7 @@ Here we just want to calculate the size of the blur circle for this point. .
 
 Depending on the distance of the distant plane y and aperture a;
 
-### s = $a * m * (1-\frac{x}{y})$
+$\Large s = a \times m \times (1-\frac{x}{y})$
 This formula can be found [here](https://en.wikipedia.org/wiki/Depth_of_field#Foreground_and_background_blur)
 
 m is the magnification at the subject plane, which is  f/(x-f) (f being the focal length).
@@ -26,19 +26,19 @@ We will express the position of this point A relatively to point O, so we calcul
  
 
 
-### $BC = \frac{x}{y}h$
+$\Large BC = \frac{x}{y}h$
 
-### $d = h - \frac{x}{y}h$
+$\Large d = h - \frac{x}{y}h$
 
 This means we have;
 
-### $\frac{x}{y} = \frac{h-d}{h}$  
+$\Large \frac{x}{y} = \frac{h-d}{h}$  
 
  so 
 
-### $s = a * m * (1 - \frac{h-d}{h})$
+$\Large s = a \times m \times (1 - \frac{h-d}{h})$
 
-###  $s = m * \frac{a}{h}d$
+$\Large s = m \times \frac{a}{h}d$
 
 The size of the blurry disk varies proportionally with distance d.  
 
@@ -46,7 +46,7 @@ d is seen on the sensor with a length that we will call d<sub>s</sub> = d * m
 
 This means :
   
-> ### **Equation1:: $s = \frac{a}{h}d_s$**
+>  **Equation1:: $\Large s = \frac{a}{h}d_s$**
 
 Interpretation:
 
@@ -58,7 +58,7 @@ O is simply the point of the line in the focus plane where the blur size is 0.
 
 Let me save some efforts but with the same logic we will find that
 
-> ### **Equation2: $s = -\frac{a}{h}d_s$**
+>  **Equation2: $\Large s = -\frac{a}{h}d_s$**
 
 d<sub>s</sub> is the abscissa and will be negative.
 
