@@ -1,5 +1,7 @@
-# The dof calculator (coming soon...)
+# The dof calculator
 <img src="https://github.com/chrisfisheye/dof/assets/156583869/370f9a58-0ffb-43a3-82f9-2a198893a77b" alt="drawing" width="200"/>
+
+[Access to it !!](https://dof-calculator-55d54.web.app/)
 
 # The method explained briefly
 
