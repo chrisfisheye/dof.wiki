@@ -10,7 +10,7 @@ Good starting point to understand how the method can be applied:
 
 # Simplification of dof equations on image/sensor plane
 
-* [Linearity_focus_blur in image plane](Linearity-focus-blur)
+* [Linearity_focus_blur in the image plane](Linearity-of-the-focus-blur-in-the-image)
 * [f# estimate](f%23-estimate)
 * [Taking into account diffraction](optimal-f%23-with-diffraction)
 
