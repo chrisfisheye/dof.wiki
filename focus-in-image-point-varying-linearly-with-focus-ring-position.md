@@ -21,7 +21,7 @@ We will use the same diagram used for the dof calculations.
 
 Let's say O and A are 2 different focus points along a line at distance x and y.
 
-We have for point O, if we note s0 the position of the focus plane relatively to the lens:
+if we note s0 the position of the focal plane relatively to the lens, We have for point O:
 
 $\Large \frac{1}{f} = \frac{1}{x} + \frac{1}{s_0}$  
 
