@@ -16,6 +16,9 @@ Good starting point to understand how the method can be applied:
 * [f# estimate](f%23-estimate)
 * [Taking into account diffraction](optimal-f%23-with-diffraction)
 
+# In image focus position varies linearly with focus ring
+* [linear realation between focus ring position and focus position in image](Linear-image-focus)
+
 # Some examples
 * [The f# estimate method applied](The-f%23-estimate-method-applied)
 * [landscape](https://github.com/chrisfisheye/dof/wiki/Landscape)
