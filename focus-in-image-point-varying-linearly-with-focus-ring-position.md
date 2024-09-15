@@ -5,7 +5,7 @@ When we move the focus ring, we can notice that along a plane (or a line) the fo
 
 Also the dof scale has the same properties as in the the dof scale in the image : the front part of the dof is equal to the behind part. Which is exactly what happens also in the image !!!
 
-<img src="../dofscale.png" width=150>
+<img src="./dofscale.png" width=150>
 
 What does this mean ??
 
