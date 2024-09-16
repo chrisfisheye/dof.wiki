@@ -18,6 +18,7 @@ Good starting point to understand how the method can be applied:
 
 # In image focus position varies linearly with focus ring
 * [linear realation between focus ring position and focus position in image](focus-in-image-point-varying-linearly-with-focus-ring-position)
+* [illustration](illustration-matchscale)
 
 # Some examples
 * [The f# estimate method applied](The-f%23-estimate-method-applied)
