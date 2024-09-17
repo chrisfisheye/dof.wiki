@@ -27,7 +27,7 @@ $\Large \frac{1}{f} = \frac{1}{x} + \frac{1}{s_0}$
 
 For point A, we note s1 the second position
 
-$\Large \frac{1}{f} = \frac{1}{x} + \frac{1}{s_1}$  
+$\Large \frac{1}{f} = \frac{1}{y} + \frac{1}{s_1}$  
 
 This means:
 
