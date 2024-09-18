@@ -51,4 +51,4 @@ We have to apply the magnification to calculate the distance l in the image plan
 
 By using equation 1 and 2 we have
 
-$\Large l = (s_1 - s_0) \frac {f}{h}$
+$\Large l = (s_1 - s_0) \frac {h}{f}$
