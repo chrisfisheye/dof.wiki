@@ -21,5 +21,5 @@ This leads to this simple equation:
 $\Large s = \frac{s_1 - s_0}{f_\\#}$
 
 > [!IMPORTANT]
-> **The focus blur varies linearily with a gradient = 1/f#**
+> **The focus blur simply varies linearily with focal plane position with a gradent = 1/f#**
 
