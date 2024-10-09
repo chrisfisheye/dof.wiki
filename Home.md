@@ -18,7 +18,7 @@ Good starting point to understand how the method can be applied:
 * [Taking into account diffraction](optimal-f%23-with-diffraction)
 
 # An alternative method
-* [main principle](main-principle-alternative)
+* [main principle](dof-alternative-method)
 * [illustration](illustration-alternative)
 
 # In image focus position varies linearly with focus ring
