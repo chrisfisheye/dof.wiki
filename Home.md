@@ -19,7 +19,7 @@ Good starting point to understand how the method can be applied:
 
 # An alternative method
 * [main principle](dof-alternative-method)
-* [illustration](illustration-alternative)
+* [illustration](dof-alternative-illustration)
 
 # In image focus position varies linearly with focus ring
 * [linear realation between focus ring position and focus position in image](focus-in-image-point-varying-linearly-with-focus-ring-position)
