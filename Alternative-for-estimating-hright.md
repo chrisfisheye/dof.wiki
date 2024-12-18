@@ -1,5 +1,5 @@
 
-* Scenario description
+## Scenario description
 
 Sometimes we may not know/estimate the height over the ground. Or maybe after the photo was taken, we do not remember at what height it was taken
 
@@ -7,7 +7,8 @@ Let's imagine I want to estimate the dof to infinity from the beginning of the p
 
 <img src="./alternative-1.jpg" alt="Alt text" width="600"/>
 
-* estimate method
+
+## estimate method
 
 The interesting point is that we may estimate the height over the ground by **estimating any height in the scene between the reference plane and the horizon line**
 I have shown in green the different possible estimates, they are all equivalent, just take the one you think you can estimate the most accurately.
