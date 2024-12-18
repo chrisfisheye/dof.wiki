@@ -16,10 +16,8 @@ Good starting point to understand how the method can be applied:
 * [Linearity of the focus_blur in the image plane](Linearity-of-the-focus-blur-in-the-image)
 * [f# estimate](f%23-estimate)
 * [Taking into account diffraction](optimal-f%23-with-diffraction)
+* [Alternative for estimating height](Alternative-for-estimating-height)
 
-# An alternative method
-* [description of the alternative method](dof-alternative-method)
-* [illustration](dof-alternative-illustration)
 
 # In image focus position varies linearly with focus ring
 * [linear realation between focus ring position and focus position in image](focus-in-image-point-varying-linearly-with-focus-ring-position)
