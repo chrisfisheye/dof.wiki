@@ -2,7 +2,7 @@
 # Some interesting properties
 
 Let's summarise some of the interesting properties:
-* The dof in the plane of reference has **constant lengt WHEREVER the focus point is located**
+* The dof in the plane of reference has **constant length WHEREVER the focus point is located**
 * the dof extends linearly with f#
 
 > [!IMPORTANT]
@@ -22,7 +22,7 @@ This method has been described by Tom Axford, member at dpreview in [this thread
 
 We can apply it at the near limit of the dof and adjust R. 
 
-In fact for an horizontal field of view calculated at the near limit we have R = 600, for vertical field of view R = 400.
+In fact for an horizontal field of view calculated at the near limit we can use R = 600. For a vertical field of view we use R = 400.
 
 # Adjust the dof
 
