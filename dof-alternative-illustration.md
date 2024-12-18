@@ -9,8 +9,10 @@ Let's imagine I want to estimate the dof to infinity from the beginning of the p
 
 The interesting point is that we may estimate the height over the ground by **estimating any height in the scene between the reference plane and the horizon line**
 I have shown in green the different possible estimates, they are all equivalent, just take the one you think you can estimate the most accurately.
+<img src="./estimate_height.jpg" alt="Alt text" width="600"/>
 
 Because this corresponds in fact to the camera height over the plane, then we simply use the usual formula for calculating the f#:
+
 $\Large f_\\# = f  \frac{k}{h}  r$
 
 We will take k = 400 for the total dof (while 800 is from the focus point).
