@@ -12,6 +12,7 @@ Let's say I do not know at which height above the ground it was shot, is there a
 
 # hyperfocal diameter
 
+<img src="./estimate_height.jpg" alt="Alt text" width="600"/>
 We can estimate the height of the man at the leff border of the image, 1.7 meter. He fills about 1/5 of the heoght so the vertical field of view at this position is 8.5 meters.
 This means that the dof to infinity from his location is
 > **f# = 400/8500 * 20 =  0.94**
