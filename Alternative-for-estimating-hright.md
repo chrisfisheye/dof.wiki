@@ -7,8 +7,11 @@ Let's imagine I want to estimate the dof to infinity from the beginning of the p
 
 <img src="./alternative-1.jpg" alt="Alt text" width="600"/>
 
+* estimate method
+
 The interesting point is that we may estimate the height over the ground by **estimating any height in the scene between the reference plane and the horizon line**
 I have shown in green the different possible estimates, they are all equivalent, just take the one you think you can estimate the most accurately.
+
 <img src="./estimate_height.jpg" alt="Alt text" width="600"/>
 
 Because this corresponds in fact to the camera height over the plane, then we simply use the usual formula for calculating the f#:
@@ -22,3 +25,7 @@ We will take r = 1/2 as a rough estimate (slightly lower in fact)
 h = 1600, I consider that this is was shot at eye level, 1.6 meter
 
 This gives f# = 2.5
+
+> [!NOTE]
+> There may be a tilt to take into account but in most cases
+> this tilt is neglectible
